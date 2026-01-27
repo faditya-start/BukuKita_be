@@ -1,0 +1,33 @@
+{
+  "name": "learn-blockchain",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faditya-start/BukuKita.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/faditya-start/BukuKita/issues"
+  },
+  "homepage": "https://github.com/faditya-start/BukuKita#readme",
+  "dependencies": {
+    "@prisma/client": "^7.3.0",
+    "bcrypt": "^6.0.0",
+    "hono": "^4.11.7",
+    "jsonwebtoken": "^9.0.3",
+    "prisma": "^7.3.0"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^25.0.10"
+  }
+}
